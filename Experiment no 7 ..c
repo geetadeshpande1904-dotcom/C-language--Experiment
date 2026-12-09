@@ -10,3 +10,5 @@ int main() {
  }
  return 0;
 }
+Enter a number: 7
+7 is Odd
