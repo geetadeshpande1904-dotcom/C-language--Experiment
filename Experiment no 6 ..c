@@ -13,3 +13,6 @@ int main() {
  printf("x < y && y < z = %d\n", logicResult);
  return 0;
 }
+a + b * c = 25
+(a + b) * c = 30
+x < y && y < z = 1
