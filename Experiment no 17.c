@@ -21,3 +21,13 @@ int main() {
  printf("\nAll members share the same memory address: %p\n", (void*)&data);
  return 0;
 }
+Size of union Data = 4 bytes
+After assigning data.i = 65:
+data.i = 65
+After assigning data.f = 3.14 (data.i is now overwritten):
+data.f = 3.14
+data.i (corrupted) = 1078523331
+After assigning data.c = 'A' (data.f is now overwritten):
+data.c = A
+data.f (corrupted) = 0.00
+All members share the same memory address: 0x7ffee2b3a9a0
