@@ -19,3 +19,6 @@ for (i = 1; i <= n; i++) {
  }
  return fact;
 }
+Output
+Enter a number: 5
+Factorial of 5 = 120
