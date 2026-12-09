@@ -7,7 +7,7 @@ int main() {
  area = PI * radius * radius;
  printf("Area of the circle = %.2f\n", area);
  return 0;
-} MIT ADT University, Pune
+}
 Sample Output
 Enter the radius of the circle: 5
 Area of the circle = 78.54
