@@ -37,3 +37,10 @@ int main() {
  printf("Concatenated string : %s\n", str1);
  return 0;
 }
+Enter first string: Hello
+Enter second string: World
+Copied string : Hello
+Reversed string : olleH
+Length of str1 : 5
+Comparison result : str1 is less than str2
+Concatenated string : HelloWorld
