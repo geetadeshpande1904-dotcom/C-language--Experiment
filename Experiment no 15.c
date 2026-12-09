@@ -40,3 +40,13 @@ int main() {
  printf("Area of triangle = %.2f\n", area);
  return 0;
 }
+[No Arguments, No Return Value]
+Enter base and height: 10 5 MIT ADT University, Pune
+Area of triangle = 25.00
+Enter base and height: 8 6
+[Arguments, No Return Value]
+Area of triangle = 24.00
+[No Arguments, Returns a Value]
+Area of triangle (using stored base and height) = 25.00
+[Arguments, Returns a Value]
+Area of triangle = 24.00
