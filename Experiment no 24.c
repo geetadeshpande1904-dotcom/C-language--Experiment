@@ -32,4 +32,12 @@ int main() {
  printf("Name : %s\n", name);
  printf("Marks : %.2f\n", marks);
  return 0;
-}
+}
+Enter Roll No: 105
+Enter Name: Kavya
+Enter Marks: 88.5
+Student details saved to file successfully.
+--- Data Read From File ---
+Roll No : 105
+Name : Kavya
+Marks : 88.50
