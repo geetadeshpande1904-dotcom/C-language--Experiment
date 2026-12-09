@@ -17,3 +17,6 @@ int main() {
  printf("\n");
  return 0;
 }
+Enter a string: Hello
+Length of the string = 5
+Reversed string = olleH
