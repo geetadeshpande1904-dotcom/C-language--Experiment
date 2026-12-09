@@ -25,3 +25,15 @@ char ch;
  printf("String entered : %s\n", name);
  return 0;
 }
+Sample Output
+Enter an integer: 25
+Enter a float value: 3.14
+Enter a double value: 9.87654
+Enter a single character: A
+Enter a string (name): John
+--- Output ---
+Integer entered : 25
+Float entered : 3.14
+Double entered : 9.88
+Character entered : A
+String entered : John
