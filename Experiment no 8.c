@@ -12,3 +12,5 @@ int main() {
  }
  return 0;
 }
+Enter a number: -8
+-8 is Negative
