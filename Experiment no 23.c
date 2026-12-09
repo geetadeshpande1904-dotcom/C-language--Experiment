@@ -15,3 +15,6 @@ int main() {
  printf("After swapping: x = %d, y = %d\n", x, y);
  return 0;
 }
+Enter two numbers: 15 30
+Before swapping: x = 15, y = 30
+After swapping: x = 30, y = 15
