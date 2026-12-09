@@ -20,3 +20,5 @@ int main() {
  printf("Number of lines in the file = %d\n", lineCount);
  return 0;
 }
+Enter the filename to count lines: student.txt
+Number of lines in the file = 1
