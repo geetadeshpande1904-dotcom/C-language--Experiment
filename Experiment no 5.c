@@ -12,3 +12,4 @@ int main() {
  they are purely for documentation purposes. */
  return 0;
 }
+The value of num is: 10
